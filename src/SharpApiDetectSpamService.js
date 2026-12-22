@@ -1,4 +1,5 @@
-const { SharpApiCoreService, SharpApiJobTypeEnum } = require('@sharpapi/sharpapi-node-core');
+const { SharpApiCoreService } = require('@sharpapi/sharpapi-node-core');
+const { name, version } = require('../package.json');
 
 /**
  * Service for detecting spam content in text using SharpAPI.com
@@ -10,7 +11,7 @@ class SharpApiDetectSpamService extends SharpApiCoreService {
    * @param {string} [apiBaseUrl='https://sharpapi.com/api/v1'] - API base URL
    */
   constructor(apiKey, apiBaseUrl = 'https://sharpapi.com/api/v1') {
-    super(apiKey, apiBaseUrl, '@sharpapi/sharpapi-node-detect-spam/1.0.1');
+    super(apiKey, apiBaseUrl, `${name}/${version}`);
   }
 
   /**
@@ -21,7 +22,7 @@ class SharpApiDetectSpamService extends SharpApiCoreService {
    */
   async detectSpam(text) {
     const data = { content: text };
-    const response = await this.makeRequest('POST', SharpApiJobTypeEnum.CONTENT_DETECT_SPAM.url, data);
+    const response = await this.makeRequest('POST', '/content/detect_spam', data);
     return this.parseStatusUrl(response);
   }
 }
