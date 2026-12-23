@@ -9,6 +9,8 @@
 
 **SharpAPI Spam Detector** analyzes text content to identify spam, promotional content, and low-quality submissions. Essential for content moderation, form protection, and maintaining community standards.
 
+Learn more about the [Spam Detector API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/spam-detector) on SharpAPI.com.
+
 ---
 
 ## 📋 Table of Contents
@@ -147,6 +149,12 @@ For detailed API specifications, refer to:
 - [@sharpapi/sharpapi-node-detect-profanities](https://www.npmjs.com/package/@sharpapi/sharpapi-node-detect-profanities)
 - [@sharpapi/sharpapi-node-detect-emails](https://www.npmjs.com/package/@sharpapi/sharpapi-node-detect-emails)
 - [@sharpapi/sharpapi-node-detect-urls](https://www.npmjs.com/package/@sharpapi/sharpapi-node-detect-urls)
+
+Related APIs on SharpAPI.com:
+
+- [AI Content Detector API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/ai-content-detector)
+- [Address Detector API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/address-detector)
+- [Proofread & Grammar Checker API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/proofread-grammar-checker)
 
 ---
 
